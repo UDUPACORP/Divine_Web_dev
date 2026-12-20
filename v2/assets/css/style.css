@@ -348,7 +348,7 @@ dialog nav button:last-child{margin-left:auto}
   .shots,.shots.few{grid-template-columns:1fr 1fr}
   .formbox{padding:16px}
   details p{padding-right:20px}
-  .fan{height:250px;margin-left:50%;width:560px;translate:-50% 0}.fan li{width:150px;height:230px}.fan img{height:110px}
+  .fan{height:250px;margin-left:calc(50% - 340px);width:680px}.fan li{width:150px;height:230px}.fan img{height:110px}
   .foot-row{text-align:center}.foot-row nav{justify-content:center}
   .foot .acts{flex-direction:column}
 }
